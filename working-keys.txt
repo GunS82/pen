@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇺🇸 OpenVPN in-ru001:1021 _nvae_
-# = отличный · 11 Мбит/с · 845 мс
+# = отличный · 11 Мбит/с · 857 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -99,7 +99,7 @@ ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
 # 2. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 966 мс
+# = отличный · 11 Мбит/с · 1054 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -201,8 +201,33 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 3. 🔒 🇮🇱 OpenVPN in-ru001:5555 TCP _zbqg_
-# = отличный · 10 Мбит/с · 962 мс
+# 3. 🟪 🇸🇪 Стокгольм _q47x_
+# = отличный · 11 Мбит/с · 4523 мс
+#profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
+[Interface]
+PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
+Address = 10.0.2.99/32
+DNS = 8.8.8.8
+Jc = 9
+Jmin = 91
+Jmax = 203
+S1 = 27
+S2 = 49
+S3 = 91
+S4 = 84
+H1 = 189350492
+H2 = 431522061
+H3 = 998342375
+H4 = 1022251435
+
+[Peer]
+PublicKey = e6blVx+SmVlVd++qcCpNV/7iStWKWeSj4ZeORe3qUnw=
+Endpoint = sto1.vpntype.dev:4000
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
+# 4. 🔒 🇮🇱 OpenVPN in-ru001:5555 TCP _zbqg_
+# = хороший · 9,6 Мбит/с · 912 мс
 #profile-title: base64:8J+UkiDwn4eu8J+HsSBPcGVuVlBOIGluLXJ1MDAxOjU1NTUgVENQIF96YnFnXw==
 client
 proto tcp
@@ -300,8 +325,8 @@ user3140786
 4Bfm3FJAHCX35GDJZdhHhdIwcEtDmEQI
 </auth-user-pass>
 
-# 4. 🔒 🇷🇺 Атланта _y26t_
-# = хороший · 9,7 Мбит/с · 1049 мс
+# 5. 🔒 🇷🇺 Атланта _y26t_
+# = хороший · 8,9 Мбит/с · 1336 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiDQkNGC0LvQsNC90YLQsCBfeTI2dF8=
 client
 proto udp
@@ -403,33 +428,8 @@ user3140786
 rx6OACXoCOcMhhiWylVylfqORqaPI2Jt
 </auth-user-pass>
 
-# 5. 🟪 🇸🇪 Стокгольм _q47x_
-# = медленный · 1,4 Мбит/с · 4273 мс
-#profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
-[Interface]
-PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
-Address = 10.0.2.99/32
-DNS = 8.8.8.8
-Jc = 9
-Jmin = 91
-Jmax = 203
-S1 = 27
-S2 = 49
-S3 = 91
-S4 = 84
-H1 = 189350492
-H2 = 431522061
-H3 = 998342375
-H4 = 1022251435
-
-[Peer]
-PublicKey = e6blVx+SmVlVd++qcCpNV/7iStWKWeSj4ZeORe3qUnw=
-Endpoint = sto1.vpntype.dev:4000
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
 # 6. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
-# = медленный · 1,1 Мбит/с · 976 мс
+# = медленный · 1,0 Мбит/с · 5572 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
