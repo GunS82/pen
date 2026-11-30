@@ -1,32 +1,7 @@
 # Ручки для дверей
 
-# 1. 🟪 🇸🇪 Стокгольм _q47x_
-# = отличный · 11 Мбит/с · 4555 мс
-#profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
-[Interface]
-PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
-Address = 10.0.2.99/32
-DNS = 8.8.8.8
-Jc = 9
-Jmin = 91
-Jmax = 203
-S1 = 27
-S2 = 49
-S3 = 91
-S4 = 84
-H1 = 189350492
-H2 = 431522061
-H3 = 998342375
-H4 = 1022251435
-
-[Peer]
-PublicKey = e6blVx+SmVlVd++qcCpNV/7iStWKWeSj4ZeORe3qUnw=
-Endpoint = sto1.vpntype.dev:4000
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
-# 2. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 934 мс
+# 1. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
+# = отличный · 11 Мбит/с · 996 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -128,8 +103,8 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 3. 🔒 🇷🇺 Атланта _y26t_
-# = отличный · 10 Мбит/с · 1036 мс
+# 2. 🔒 🇷🇺 Атланта _y26t_
+# = отличный · 11 Мбит/с · 1006 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiDQkNGC0LvQsNC90YLQsCBfeTI2dF8=
 client
 proto udp
@@ -231,8 +206,33 @@ user3140786
 rx6OACXoCOcMhhiWylVylfqORqaPI2Jt
 </auth-user-pass>
 
+# 3. 🟪 🇸🇪 Стокгольм _q47x_
+# = отличный · 11 Мбит/с · 4078 мс
+#profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
+[Interface]
+PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
+Address = 10.0.2.99/32
+DNS = 8.8.8.8
+Jc = 9
+Jmin = 91
+Jmax = 203
+S1 = 27
+S2 = 49
+S3 = 91
+S4 = 84
+H1 = 189350492
+H2 = 431522061
+H3 = 998342375
+H4 = 1022251435
+
+[Peer]
+PublicKey = e6blVx+SmVlVd++qcCpNV/7iStWKWeSj4ZeORe3qUnw=
+Endpoint = sto1.vpntype.dev:4000
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
 # 4. 🔒 🇮🇱 OpenVPN in-ru001:5555 TCP _zbqg_
-# = медленный · 2,1 Мбит/с · 853 мс
+# = медленный · 2,4 Мбит/с · 934 мс
 #profile-title: base64:8J+UkiDwn4eu8J+HsSBPcGVuVlBOIGluLXJ1MDAxOjU1NTUgVENQIF96YnFnXw==
 client
 proto tcp
@@ -330,9 +330,9 @@ user3140786
 4Bfm3FJAHCX35GDJZdhHhdIwcEtDmEQI
 </auth-user-pass>
 
-# 5. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = медленный · 2,0 Мбит/с · 5164 мс
-#profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
+# 5. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
+# = медленный · 1,4 Мбит/с · 402 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
 dev tun
