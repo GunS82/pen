@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 940 мс
+# = отличный · 11 Мбит/с · 932 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -103,9 +103,9 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 2. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
-# = отличный · 10 Мбит/с · 678 мс
-#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
+# 2. 🔒 OpenVPN in-ru008:3003 _5p29_
+# = отличный · 10 Мбит/с · 5095 мс
+#profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
 dev tun
@@ -206,8 +206,13 @@ user3140786
 P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
 </auth-user-pass>
 
-# 3. 🔒 🇷🇺 OpenVPN in-ru001:5555 TCP _zbqg_
-# = хороший · 8,5 Мбит/с · 819 мс
+# 3. 🔷 🇷🇺 Астана _f37n_
+# = хороший · 8,8 Мбит/с · 533 мс
+#profile-title: base64:8J+UtyDwn4e38J+HuiDQkNGB0YLQsNC90LAgX2YzN25f
+vless://24f1aacc-ffdd-4c4c-a5ec-6a557503a2e9@ast1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ast1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%20_f37n_
+
+# 4. 🔒 🇷🇺 OpenVPN in-ru001:5555 TCP _zbqg_
+# = хороший · 8,2 Мбит/с · 807 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjU1NTUgVENQIF96YnFnXw==
 client
 proto tcp
@@ -304,11 +309,6 @@ q7cKZBnLmAxkC8TmVHN7aw==
 user3140786
 4Bfm3FJAHCX35GDJZdhHhdIwcEtDmEQI
 </auth-user-pass>
-
-# 4. 🔷 🇷🇺 Астана _f37n_
-# = хороший · 8,4 Мбит/с · 544 мс
-#profile-title: base64:8J+UtyDwn4e38J+HuiDQkNGB0YLQsNC90LAgX2YzN25f
-vless://24f1aacc-ffdd-4c4c-a5ec-6a557503a2e9@ast1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ast1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%20_f37n_
 
 # 5. 🔷 🇰🇿 Алматы _mr3g_
 #profile-title: base64:8J+UtyDwn4ew8J+HvyDQkNC70LzQsNGC0YsgX21yM2df
