@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = отличный · 11 Мбит/с · 843 мс
+# = отличный · 11 Мбит/с · 844 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -98,8 +98,33 @@ user3140786
 ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
-# 2. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 952 мс
+# 2. 🟪 AmneziaWG in-ru001 _hc54_
+# = отличный · 10 Мбит/с · 4664 мс
+#profile-title: base64:8J+fqiBBbW5lemlhV0cgaW4tcnUwMDEgX2hjNTRf
+[Interface]
+PrivateKey = QAixGmvGXI8WHL8o3jSQKjb75y/9qeRz4MrWG4LBWEM=
+Address = 10.0.0.22/32
+DNS = 8.8.8.8
+Jc = 3
+Jmin = 89
+Jmax = 601
+S1 = 101
+S2 = 34
+S3 = 139
+S4 = 77
+H1 = 919296802
+H2 = 1746709890
+H3 = 138171130
+H4 = 314684213
+
+[Peer]
+PublicKey = DnTZzoogW5ZZKEhA+Rn4ZfrxTj2SQ4qjSLgq65Mskw8=
+Endpoint = in-ru001.vpntype.dev:2000
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
+# 3. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
+# = отличный · 10 Мбит/с · 973 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -201,33 +226,8 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 3. 🟪 AmneziaWG in-ru001 _hc54_
-# = хороший · 9,9 Мбит/с · 4658 мс
-#profile-title: base64:8J+fqiBBbW5lemlhV0cgaW4tcnUwMDEgX2hjNTRf
-[Interface]
-PrivateKey = QAixGmvGXI8WHL8o3jSQKjb75y/9qeRz4MrWG4LBWEM=
-Address = 10.0.0.22/32
-DNS = 8.8.8.8
-Jc = 3
-Jmin = 89
-Jmax = 601
-S1 = 101
-S2 = 34
-S3 = 139
-S4 = 77
-H1 = 919296802
-H2 = 1746709890
-H3 = 138171130
-H4 = 314684213
-
-[Peer]
-PublicKey = DnTZzoogW5ZZKEhA+Rn4ZfrxTj2SQ4qjSLgq65Mskw8=
-Endpoint = in-ru001.vpntype.dev:2000
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
 # 4. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = хороший · 6,9 Мбит/с · 4633 мс
+# = хороший · 9,8 Мбит/с · 5153 мс
 #profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
