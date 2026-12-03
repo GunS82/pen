@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = отличный · 11 Мбит/с · 874 мс
+# = отличный · 11 Мбит/с · 835 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -99,6 +99,7 @@ ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
 # 2. 🔒 OpenVPN in-ru008:3003 _5p29_
+# = хороший · 9,1 Мбит/с · 6917 мс
 #profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
