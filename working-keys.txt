@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = отличный · 11 Мбит/с · 851 мс
+# = отличный · 11 Мбит/с · 842 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -99,7 +99,7 @@ ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
 # 2. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 936 мс
+# = отличный · 10 Мбит/с · 1176 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -201,8 +201,12 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 3. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = отличный · 11 Мбит/с · 5677 мс
+# 3. 🔷 🇺🇸 Чикаго _u46s_
+# = хороший · 8,0 Мбит/с · 906 мс
+#profile-title: base64:8J+UtyDwn4e68J+HuCDQp9C40LrQsNCz0L4gX3U0NnNf
+vless://ab8d5c11-2830-4583-be30-14fda11de7b6@chi1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=chi1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A7%D0%B8%D0%BA%D0%B0%D0%B3%D0%BE%20_u46s_
+
+# 4. 🔒 OpenVPN in-ru008:3003 _5p29_
 #profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
@@ -303,7 +307,3 @@ A2dLDrraaZTyc9iOiAyolD4=
 user3140786
 P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
 </auth-user-pass>
-
-# 4. 🔷 🇺🇸 Чикаго _u46s_
-#profile-title: base64:8J+UtyDwn4e68J+HuCDQp9C40LrQsNCz0L4gX3U0NnNf
-vless://ab8d5c11-2830-4583-be30-14fda11de7b6@chi1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=chi1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A7%D0%B8%D0%BA%D0%B0%D0%B3%D0%BE%20_u46s_
