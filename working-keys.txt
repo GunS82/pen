@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = отличный · 11 Мбит/с · 896 мс
+# = отличный · 11 Мбит/с · 934 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -99,7 +99,7 @@ ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
 # 2. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 1168 мс
+# = отличный · 11 Мбит/с · 1074 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -201,37 +201,9 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 3. 🟪 AmneziaWG in-ru001 _hc54_
-# = отличный · 10 Мбит/с · 4781 мс
-#profile-title: base64:8J+fqiBBbW5lemlhV0cgaW4tcnUwMDEgX2hjNTRf
-[Interface]
-PrivateKey = QAixGmvGXI8WHL8o3jSQKjb75y/9qeRz4MrWG4LBWEM=
-Address = 10.0.0.22/32
-DNS = 8.8.8.8
-Jc = 3
-Jmin = 89
-Jmax = 601
-S1 = 101
-S2 = 34
-S3 = 139
-S4 = 77
-H1 = 919296802
-H2 = 1746709890
-H3 = 138171130
-H4 = 314684213
-
-[Peer]
-PublicKey = DnTZzoogW5ZZKEhA+Rn4ZfrxTj2SQ4qjSLgq65Mskw8=
-Endpoint = in-ru001.vpntype.dev:2000
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
-# 4. 🔷 🇺🇸 Чикаго _u46s_
-#profile-title: base64:8J+UtyDwn4e68J+HuCDQp9C40LrQsNCz0L4gX3U0NnNf
-vless://ab8d5c11-2830-4583-be30-14fda11de7b6@chi1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=chi1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A7%D0%B8%D0%BA%D0%B0%D0%B3%D0%BE%20_u46s_
-
-# 5. 🔒 OpenVPN in-ru008:3003 _5p29_
-#profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
+# 3. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
+# = отличный · 10 Мбит/с · 671 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
 dev tun
@@ -331,3 +303,32 @@ A2dLDrraaZTyc9iOiAyolD4=
 user3140786
 P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
 </auth-user-pass>
+
+# 4. 🟪 AmneziaWG in-ru001 _hc54_
+# = отличный · 10 Мбит/с · 4860 мс
+#profile-title: base64:8J+fqiBBbW5lemlhV0cgaW4tcnUwMDEgX2hjNTRf
+[Interface]
+PrivateKey = QAixGmvGXI8WHL8o3jSQKjb75y/9qeRz4MrWG4LBWEM=
+Address = 10.0.0.22/32
+DNS = 8.8.8.8
+Jc = 3
+Jmin = 89
+Jmax = 601
+S1 = 101
+S2 = 34
+S3 = 139
+S4 = 77
+H1 = 919296802
+H2 = 1746709890
+H3 = 138171130
+H4 = 314684213
+
+[Peer]
+PublicKey = DnTZzoogW5ZZKEhA+Rn4ZfrxTj2SQ4qjSLgq65Mskw8=
+Endpoint = in-ru001.vpntype.dev:2000
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
+# 5. 🔷 🇺🇸 Чикаго _u46s_
+#profile-title: base64:8J+UtyDwn4e68J+HuCDQp9C40LrQsNCz0L4gX3U0NnNf
+vless://ab8d5c11-2830-4583-be30-14fda11de7b6@chi1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=chi1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A7%D0%B8%D0%BA%D0%B0%D0%B3%D0%BE%20_u46s_
