@@ -13,6 +13,7 @@
     --card: #fffdf8;
     --line: #e4dccf;
     --ok: #1c6b45;
+    --down: #8a3a2a;
   }
   * { box-sizing: border-box; }
   body {
@@ -25,6 +26,18 @@
   h1 { font-size: 1.7rem; font-weight: 650; margin: 0 0 .35rem; letter-spacing: -.02em; }
   .hint { color: var(--muted); margin: 0 0 1.2rem; }
   h2 { font-size: 1rem; font-weight: 650; margin: 0 0 .7rem; }
+  .status {
+    margin: 0 0 1.35rem;
+    padding: .95rem 1rem 1rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  .status .when { color: var(--muted); margin: 0 0 .55rem; font-size: .95rem; }
+  .status .vg { margin: .15rem 0; font-size: 1.15rem; font-weight: 650; }
+  .status .vg.up { color: var(--ok); }
+  .status .vg.down { color: var(--down); }
+  .keys-title { margin-top: 0; }
   .card {
     background: var(--card);
     border: 1px solid var(--line);
@@ -69,7 +82,13 @@
 <main>
   <h1>Ручки для дверей</h1>
   <p class="hint">Проверяем ручки от запертых дверей.</p>
-  <h2>Можно пользоваться</h2>
+  <section class="status" aria-label="Статус">
+      <p class="when">Последняя проверка: 04.12.2026 14:20 МСК</p>
+      <p class="vg down">Амано недоступен</p>
+      <p class="vg down">Браун недоступен</p>
+    </section>
+
+  <h2 class="keys-title">Можно пользоваться</h2>
   <div id="list"><p class="empty">Загрузка…</p></div>
 </main>
 <div id="toast" role="status"></div>
