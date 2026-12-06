@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🟪 AmneziaWG in-ru001 _hc54_
-# = хороший · 10,0 Мбит/с · 5848 мс
+# = отличный · 10 Мбит/с · 6137 мс
 #profile-title: base64:8J+fqiBBbW5lemlhV0cgaW4tcnUwMDEgX2hjNTRf
 [Interface]
 PrivateKey = QAixGmvGXI8WHL8o3jSQKjb75y/9qeRz4MrWG4LBWEM=
@@ -26,7 +26,7 @@ AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
 # 2. 🟪 🇸🇪 Стокгольм _q47x_
-# = хороший · 9,9 Мбит/с · 5340 мс
+# = хороший · 8,1 Мбит/с · 5307 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
@@ -51,7 +51,7 @@ AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
 # 3. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = хороший · 7,3 Мбит/с · 10438 мс
+# = медленный · 2,7 Мбит/с · 1611 мс
 #profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
