@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🟪 🇸🇪 Стокгольм _q47x_
-# = приемлемый · 4,6 Мбит/с · 5845 мс
+# = хороший · 8,2 Мбит/с · 5785 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
@@ -26,7 +26,7 @@ AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
 # 2. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = приемлемый · 4,6 Мбит/с · 7371 мс
+# = медленный · 1,5 Мбит/с · 16131 мс
 #profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
