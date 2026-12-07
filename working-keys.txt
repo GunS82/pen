@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🟪 🇸🇪 Стокгольм _q47x_
-# = хороший · 9,8 Мбит/с · 5842 мс
+# = хороший · 6,1 Мбит/с · 4920 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
@@ -25,9 +25,9 @@ Endpoint = sto1.vpntype.dev:4000
 AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
-# 2. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = медленный · 2,3 Мбит/с · 10294 мс
-#profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
+# 2. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
+# = хороший · 5,7 Мбит/с · 682 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
 dev tun
