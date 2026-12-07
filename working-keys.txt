@@ -1,8 +1,8 @@
 # Ручки для дверей
 
-# 1. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = хороший · 6,1 Мбит/с · 5938 мс
-#profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
+# 1. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
+# = хороший · 9,8 Мбит/с · 494 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
 dev tun
@@ -104,6 +104,7 @@ P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
 </auth-user-pass>
 
 # 2. 🟪 🇸🇪 Стокгольм _q47x_
+# = хороший · 6,9 Мбит/с · 4457 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
