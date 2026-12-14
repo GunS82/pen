@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = отличный · 11 Мбит/с · 946 мс
+# = отличный · 11 Мбит/с · 1010 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -104,7 +104,7 @@ AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
 # 2. 🟪 🇸🇪 Стокгольм _q47x_
-# = отличный · 10 Мбит/с · 4158 мс
+# = отличный · 10 Мбит/с · 4681 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
@@ -128,33 +128,8 @@ Endpoint = sto1.vpntype.dev:4000
 AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
-# 3. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
-# = отличный · 10 Мбит/с · 4968 мс
-#profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
-[Interface]
-PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
-Address = 10.0.3.124/32
-DNS = 8.8.8.8
-Jc = 3
-Jmin = 77
-Jmax = 519
-S1 = 145
-S2 = 149
-S3 = 92
-S4 = 115
-H1 = 511943400
-H2 = 1923611551
-H3 = 1062634608
-H4 = 2026296668
-
-[Peer]
-PublicKey = uiqOON0rv4MOckeNkXK4L8SYoQoDYFGu7gwYRyXjICc=
-Endpoint = ams5.vpntype.dev:2500
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
-# 4. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = хороший · 9,4 Мбит/с · 829 мс
+# 3. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
+# = хороший · 9,8 Мбит/с · 772 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -251,8 +226,33 @@ user3140786
 ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
+# 4. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
+# = хороший · 9,6 Мбит/с · 4888 мс
+#profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
+[Interface]
+PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
+Address = 10.0.3.124/32
+DNS = 8.8.8.8
+Jc = 3
+Jmin = 77
+Jmax = 519
+S1 = 145
+S2 = 149
+S3 = 92
+S4 = 115
+H1 = 511943400
+H2 = 1923611551
+H3 = 1062634608
+H4 = 2026296668
+
+[Peer]
+PublicKey = uiqOON0rv4MOckeNkXK4L8SYoQoDYFGu7gwYRyXjICc=
+Endpoint = ams5.vpntype.dev:2500
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
 # 5. 🔒 OpenVPN in-ru008:3003 _5p29_
-# = медленный · 2,9 Мбит/с · 6726 мс
+# = хороший · 7,3 Мбит/с · 4740 мс
 #profile-title: base64:8J+UkiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
