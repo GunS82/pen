@@ -1,7 +1,7 @@
 # Ручки для дверей
 
 # 1. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = отличный · 11 Мбит/с · 1064 мс
+# = отличный · 10 Мбит/с · 853 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -99,7 +99,7 @@ ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
 # 2. 🟪 🇸🇪 Стокгольм _q47x_
-# = отличный · 10 Мбит/с · 5026 мс
+# = хороший · 10,0 Мбит/с · 4603 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
@@ -124,7 +124,7 @@ AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
 # 3. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = хороший · 9,6 Мбит/с · 1026 мс
+# = хороший · 9,8 Мбит/с · 1009 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -227,7 +227,7 @@ AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
 # 4. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
-# = хороший · 9,2 Мбит/с · 5264 мс
+# = хороший · 9,5 Мбит/с · 4925 мс
 #profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
 [Interface]
 PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
@@ -252,7 +252,7 @@ AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
 # 5. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
-# = медленный · 1,7 Мбит/с · 447 мс
+# = медленный · 1,6 Мбит/с · 534 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
