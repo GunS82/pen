@@ -1,217 +1,7 @@
 # Ручки для дверей
 
-# 1. 🔒 🇷🇺 OpenVPN Лондон _vgwq_
-# = отличный · 10 Мбит/с · 697 мс
-#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOINCb0L7QvdC00L7QvSBfdmd3cV8=
-client
-proto udp
-dev tun
-resolv-retry infinite
-nobind
-persist-key
-persist-tun
-remote-cert-tls server
-verify-x509-name server name
-auth SHA256
-auth-user-pass
-cipher AES-128-GCM
-tls-client
-tls-version-min 1.2
-tls-cipher TLS-ECDHE-RSA-WITH-AES-128-GCM-SHA256:TLS-ECDHE-ECDSA-WITH-AES-128-GCM-SHA256
-ignore-unknown-option block-outside-dns
-setenv opt block-outside-dns # Prevent Windows 10 DNS leak
-verb 3
-remote in-ru001.vpntype.dev 5000
-<ca>
------BEGIN CERTIFICATE-----
-MIIDHTCCAgWgAwIBAgIUfBq/J460LhudJXYXBDSz2M/RGD0wDQYJKoZIhvcNAQEL
-BQAwHjEcMBoGA1UEAwwTbG9uMS52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwNzM4
-MjJaFw0zNjA5MjEwNzM4MjJaMB4xHDAaBgNVBAMME2xvbjEudnBudHlwZS5kZXYg
-Q0EwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC2dgtFSIVJS9PaerNK
-RERhXoBEyfC70w2ixpQYx2pZQ9IZloDGQ3j97UiNl0xHhnl82Gjgmph+EetK21HC
-qYQ3ydefXIfb9ciY8ys4QoS8T9iFGttXQb/AkR+xW6unxi6UcG50L+U5CJ/9AtlY
-HdBDguw9zD8e2Z12OpHTVfn04T/7gnmbfp3Q7ezcn1OiZ5mxzdnWl8kdffMFd0NG
-B4UsfuoL54hNJxbpZIp1Lk5Ghmvs9vlA1uJUnedoBlUqAzIlhT1WjQuD/9hSNNwQ
-7sL1/tm8h5SCQfOK/JYN/cpskFXVhs8h4qOpRAT2Y4VlR1t1mf2GxwvSNsDgJTZt
-TbInAgMBAAGjUzBRMB0GA1UdDgQWBBT2OF+NV88E8AjrQ5HC3S2UXmZidTAfBgNV
-HSMEGDAWgBT2OF+NV88E8AjrQ5HC3S2UXmZidTAPBgNVHRMBAf8EBTADAQH/MA0G
-CSqGSIb3DQEBCwUAA4IBAQBBsVx+2HlpO8JsmIW1wTNtSz5PnoUmwukz4mQGA559
-ve3p6KPpyXRdMlFGAc/r/Ibr69L1ZIv2AaOnvqaR9rIHtMdsXAuA/HLWe4fsIwVh
-AaGXDVPutsle0YFty6v7TN6BT/5euE+YpASD5MI0yu903DN3IQaF6/Bh9dbpF96R
-zjZFNMgexbrZv69m8RO9WYVYKZJbsUTdAheq5OJ7lfr9cE0ifw6jLcZfoGHnP7oi
-xqNqhpFkEQYUf6mjlvn2wYielXr2WUNdbPguY33+n4VgqDPH0Et2a5DRCpahh82V
-TFHQFY6lhInORdvD2BBHBayvCShiHOlP12AOdAbi0Z9T
------END CERTIFICATE-----
-
-</ca>
-<cert>
------BEGIN CERTIFICATE-----
-MIIDCzCCAfOgAwIBAgIUBSJTshNMxFSomoFBUVj+rEQ120kwDQYJKoZIhvcNAQEL
-BQAwHjEcMBoGA1UEAwwTbG9uMS52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwNzM4
-MjJaFw0zNjA5MjEwNzM4MjJaMBExDzANBgNVBAMMBnNlcnZlcjCCASIwDQYJKoZI
-hvcNAQEBBQADggEPADCCAQoCggEBAM2JAvP6P60I5BYonFreK4SFoGEff4ld2NZG
-tiMKEddGJWLT1UW5Edahqs/VNC2RZFlq5WYInDytwRMgqE8vL4fAQCE3+cUCxi2h
-phS5fAbXCXSQbeHBynGTFKQswZCChVDP1HJWP5l6vpKT2wvtxUbGw48RPQESzqFs
-CcDbjwFpNqJCm5u7dDOh4jHJVS/q8tDd9WTBbmQDGVEJmtJBm8CXnFh/y7Xucwu2
-4ewIG2ueUtVHN3itDwpR8YmYOIwpa0amtKlgZI6JQeW5YZBP16x01GnSyGXaH5WJ
-I6svjScUMPAaDYWtbGOQC0D8L7pHXHTjx6+vdKPHApy+dSoCyL8CAwEAAaNOMEww
-CQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwHQYD
-VR0OBBYEFHtnnoYaiilLpoaGqdTYp02RcHEUMA0GCSqGSIb3DQEBCwUAA4IBAQCG
-zGs+gx5nlNz70fTOUGo2Z5Y3Kqqxm2nqFTqT5mwLewVCjWCVo9YeRgWEEZgAQT4R
-TVzUbPSP/eCt211Tc4hCq5g8MLUnRmCrgamPyJtxnhc5NkpxeBZV9AOliiXkFRws
-R8JPSOKnMKWXo5Q+JkmfQzFI9KeRFdTb1jcO7nRihvbJP1jJfut0Xr1MBVY0ys0M
-p+3YoGgcFNV26TkA9cTHtP1YJNXcD06KObKFEKYJcLwUnvws6M2gfNZnLJBfaCIY
-YKGStVgEJTPvbzuxuaOJXFR74T0YumMhLyAZEk2k/KY+yWi2jcrnhMPj7VI+M2It
-BGASqM8e8SNaDLl6YZeT
------END CERTIFICATE-----
-
-</cert>
-<key>
------BEGIN PRIVATE KEY-----
-MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDNiQLz+j+tCOQW
-KJxa3iuEhaBhH3+JXdjWRrYjChHXRiVi09VFuRHWoarP1TQtkWRZauVmCJw8rcET
-IKhPLy+HwEAhN/nFAsYtoaYUuXwG1wl0kG3hwcpxkxSkLMGQgoVQz9RyVj+Zer6S
-k9sL7cVGxsOPET0BEs6hbAnA248BaTaiQpubu3QzoeIxyVUv6vLQ3fVkwW5kAxlR
-CZrSQZvAl5xYf8u17nMLtuHsCBtrnlLVRzd4rQ8KUfGJmDiMKWtGprSpYGSOiUHl
-uWGQT9esdNRp0shl2h+ViSOrL40nFDDwGg2FrWxjkAtA/C+6R1x048evr3SjxwKc
-vnUqAsi/AgMBAAECggEAN8bbx0v9Jb8I7r58l+g81QzSVikPGj8ejh/IY7/i0ZHW
-qXglI3Oy1JUw3o/URh1zpxRsRoFFrO3WPJObOUnr0yIoBRvEq2MyVsXMZUlk0BJh
-HYHoX+CQSLwKWPdQXCAff6u20oR3Y/Y8a1i2lAklhSyBe3zJGlZ5PrMr/mtW5qGi
-zjfHOFhn3QrlKCkJsAuFvpqnjlczjr+DxArRCcRtlwwNwQ89Q6vBCLhlN/MUnpPg
-6E/06tW7dlE+Ymd0gNX6brGxbx9eG1kuLojVy9qVb0Vnz+dcXj7JkAOdaCLAE8SE
-pBYacD7L6EVUaBtPgXVooE/meAG4mFzwXiVYF9DpOQKBgQD7Tsyq7avF6HM2fLmd
-S3Jrxq27PKcvFwPVKiRydhvsC0RmJRnvt1RVxPE+56PWWBX1ZvdRGVgMWhCZACfa
-9YRxsLWh0vRvx2WiwJ/Ezz458xtGvGJy3PXd6daTHmAqaSsnC5QQ1YJeD5SHvWvH
-stc6apXSDcw+La51CtuwwlGY2wKBgQDRX22g4ID1tgTpEZk+BBd8Mv106eT9iNyC
-5wUY3QpGVhWFcF8h84+53RV/FZpPylwq/bVndk9oKqN5nqTRt16rh+uD/h+mQwo1
-Vm22bGWdwUEndc2L9vYjB0VDh9AlQcftHCzDubj3OXcMijuO9EQoWVIjD8i/ZESs
-yiC+t5Cy7QKBgH1NlAUiDkTWmyOu2snQBZQxcwxpuJ5lJlcR9SxRMajnEUqw8xaw
-XU+KrBMGYo2MTB6ZIXWBYoJ+Icp35mdphYk+Z8HxMknNrSKSUtdJ0igIzC/f3GKT
-Q9BLON8QBTkASTDluAUQwDjwIcnwq53d0SziWiNrF8xk8JiROmsO6KqDAoGABldu
-mZ3TKh4OPgTzcEZtc6yTsrPW5Lr9etWGeP9Q7Vp0ImuJ5hxbcRS6LvQ3jU0ix4aR
-tQWHWC9abjeY5GU6b9WZE5Fh4gZLy9vHTOwxk7qjv48435FmWR9CQM5fRpGcfZkJ
-3g/FA2/xJCcXsLfDTLmP3FIBEZL25YjlvwEOV+0CgYEA6jllJaqciElDWPPVbEf4
-ZrrjesdmDH51qwbKHHb2tMJFi537ihUazNN89YBkCecLUgGlqRQlku0DuEKEtDWf
-Eg04zkeazBez23mb4RqqrFsJWfc38qEz9ogqKyZgm0SVvuJ/HrenJVCRzdzvXyMh
-csDF5MshI0OxYzpswVUafqQ=
------END PRIVATE KEY-----
-
-</key>
-<auth-user-pass>
-user3140786
-fBMOkhNQvDDUrVXyRWLusEE86JNIUd3I
-</auth-user-pass>
-
-# 2. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
-# = хороший · 9,5 Мбит/с · 410 мс
-#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
-client
-proto udp
-dev tun
-resolv-retry infinite
-nobind
-persist-key
-persist-tun
-remote-cert-tls server
-verify-x509-name server name
-auth SHA256
-auth-user-pass
-cipher AES-128-GCM
-tls-client
-tls-version-min 1.2
-tls-cipher TLS-ECDHE-RSA-WITH-AES-128-GCM-SHA256:TLS-ECDHE-ECDSA-WITH-AES-128-GCM-SHA256
-ignore-unknown-option block-outside-dns
-setenv opt block-outside-dns
-verb 3
-
-remote in-ru008.vpntype.dev 3003
-<ca>
------BEGIN CERTIFICATE-----
-MIIDSzCCAjOgAwIBAgIULm9mbbwNkMdgN5xEZa0BtWcPoLMwDQYJKoZIhvcNAQEL
-BQAwFjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0EwHhcNMjYwODA3MDYzNjUwWhcNMzYw
-ODA0MDYzNjUwWjAWMRQwEgYDVQQDDAtFYXN5LVJTQSBDQTCCASIwDQYJKoZIhvcN
-AQEBBQADggEPADCCAQoCggEBAJ4RiH71MIL7qTjiuMykwW+VTYaNSzubDmV25029
-/jqkzJWHoDAJGPvq+g85wVK4w0S6scmiIYigy0Qevct8AsUsnJmqnGlNNKiLJUB5
-2FxWXozWZcZ3kohl+MaEQ+r6ZCiKycxAt6mkbF1UNjaTsoSMkdbXiESVOxD4vJtp
-nYRn3GAOkcRzsGIFkii6GJ6FQARr0hy2GlLNnZcA1sfHKSDVOgh2qh3FGqUA37ui
-ro/uAbFpemcJo80dUETOv/fKHGZWx+On8KchE6dmOKqoZOhNn+rFYFh2L77rH4Zo
-0Xb3C77B+MAP7p9kRTnTT2qH9yJ1goYyecd1FtubOMVr0GMCAwEAAaOBkDCBjTAd
-BgNVHQ4EFgQURE36PpK6bMdlaSUFOX9UgANmAeQwUQYDVR0jBEowSIAURE36PpK6
-bMdlaSUFOX9UgANmAeShGqQYMBYxFDASBgNVBAMMC0Vhc3ktUlNBIENBghQub2Zt
-vA2Qx2A3nERlrQG1Zw+gszAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkq
-hkiG9w0BAQsFAAOCAQEAQhH3yBEpSnqoDy3mvjXIiNf5wmfeDQHKREgJ7sim4QBP
-bAylg12OGssBH4p/EyA5fAoPIa5PaVaCcp2kBpfjWa/VTfeSM6Kc4xpJI2HdHXtm
-Xf+Idcvgg7GbulYJynQFf/5bq7b0FjlvuQFISS5gwfpXFYTF2N90xQSUqJmte68P
-zhE9BeBI2ktHo5EIWpDKa3BcYyDGVnIiS3E5ii7nlJQx/Y/xd5ZqilajTg2F6PZf
-4nnsQvelLuaV6AdvF9C0e0eICRbh971hnyF5f5zKEFTViWWi5OZNg0YwXiiQM6D5
-NGC10GCuCUCL1P4t+Gh3fEeALWZNzPusl92h3puj8w==
------END CERTIFICATE-----
-</ca>
-<cert>
------BEGIN CERTIFICATE-----
-MIIDbzCCAlegAwIBAgIRAK6iUuPlZk0tBBN0IsZYW4swDQYJKoZIhvcNAQELBQAw
-FjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0EwHhcNMjYwODA3MDYzNjUyWhcNMjgxMTA5
-MDYzNjUyWjArMSkwJwYDVQQDDCBTZExSQzc1R01mMzNnQ0lIcWhPMzZma0JPNFJC
-a1JuQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMGyx0hWXBQGF88C
-5xNiXHGfE6EEedW7JMp/g5qujwTwOC7XABY4kvw+pHFIbMnk6+fRl3CgfbmX5y3r
-pcL9CGW2cQux6u562vyC2POnG3q+p5o1PEbDjW+U0zNwmG+U2s8IsBvanZnWG9FY
-ZGFm/4HnavysWMYhzGjdWAQriLuyo3bTS6I1rWAMngZTu6RbYSUx/szzPqpzKJTK
-761/3M4CXXu2GEfyZeLYdX4OO9WbFEbDjmnf2UJXjfUOGmlmLmKpSvhS8qhSDab7
-ylPnnAKsm2f3N+6xoNkz+8y3fmfuCr81MMKa6HXQ/NS3Ny+ImT1ZXW1FOmxM41bB
-EYmv2R8CAwEAAaOBojCBnzAJBgNVHRMEAjAAMB0GA1UdDgQWBBT5GKI4vMgbC7zK
-fWY86dx2FKQgdTBRBgNVHSMESjBIgBRETfo+krpsx2VpJQU5f1SAA2YB5KEapBgw
-FjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0GCFC5vZm28DZDHYDecRGWtAbVnD6CzMBMG
-A1UdJQQMMAoGCCsGAQUFBwMCMAsGA1UdDwQEAwIHgDANBgkqhkiG9w0BAQsFAAOC
-AQEAesltoVAx5u1VmwodUWxG8DCiqxgNPpcesEKYWJmxXaaqk8CcsJeMkkq6Unuj
-/agSb80coK/8KuN9nxZxuIEbV+/hn2yG37TT3esACQ600OBomvDYEaTuhbol9VG/
-MIwctzXl/2JGvx8vluEAzjroz0VINxhVFHxbZ8Z2jvf1oql8otSW0FQuih4eMZUU
-KTkDGAT+AyxbBuWyqBfViIkBRWuivz/0uV8fUPWuYkSecrROUD7Ts7mK9QwTBeGP
-lkIQSZrgiAVklRYH0rHh9FSQ1Vakf+UCSwlH56x+o7vjua6cdAGJhh305R5zoAGk
-oE3SAcIoK9eiha2LH8/3VkwPtg==
------END CERTIFICATE-----
-</cert>
-<key>
------BEGIN PRIVATE KEY-----
-MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDBssdIVlwUBhfP
-AucTYlxxnxOhBHnVuyTKf4Oaro8E8Dgu1wAWOJL8PqRxSGzJ5Ovn0ZdwoH25l+ct
-66XC/QhltnELseruetr8gtjzpxt6vqeaNTxGw41vlNMzcJhvlNrPCLAb2p2Z1hvR
-WGRhZv+B52r8rFjGIcxo3VgEK4i7sqN200uiNa1gDJ4GU7ukW2ElMf7M8z6qcyiU
-yu+tf9zOAl17thhH8mXi2HV+DjvVmxRGw45p39lCV431DhppZi5iqUr4UvKoUg2m
-+8pT55wCrJtn9zfusaDZM/vMt35n7gq/NTDCmuh10PzUtzcviJk9WV1tRTpsTONW
-wRGJr9kfAgMBAAECggEATbRds8xJRhMnq/k7IBCei0pIwpicE7zuxnmfHweWAmIn
-98pyk3eAp8ati3CFi/zVEnuHaDxKE5E3wbk+F1oQ61TkRs/KMn+AqDoJtL0+DeC8
-NeXTV4QNkky+6WzrCiBKIzIWDCaIgPVe1X3DTzvVlpRy3Ah72Igoi4z4STv5r2oI
-6QecDcsFO8x8ouMw58chBk0JjbE7Xjy4K9RmEkx+DOgbx/WPugHsttoI7n2p1QyB
-yHXubQeHPDs45JB5cRSJgWRdGbCvduCyVC4Wq8ztE8S2sjGmaidEQ7y37/eccgTu
-Tb/Du0aPgncpC25dDSr4kiDjy/yDnpTfEijGHNPm8QKBgQDj5ihrvZMypgbK8DjX
-36paIMhZL/pQYTk8l+S/1RNVf79k7KsujyP67jJHkJ9PjQQJjPgP9ZwpUsv0V2wB
-0mErFFQwLYZR54UiUb7W4PoVcNXYTlXWBsu/fFOZK6+E799P2orGyXPitblC2/yg
-fy7dehQrYug9WTniQZptyTEN1wKBgQDZlQtNDXi+4P5fEvOuHec0+3QxlnDabWij
-BZu/RuL80duiJASdt70WnUyl8VeC/RMuyGdHs9HCf0LzJrCnL3cHjVVN6WzBFbUA
-tQ665YJSEeACBcrbXAlM0ntz8d0i+22ErgUe6zI7ZuTGzyWsYMwvzLh5fjkK8vTN
-iyDGdYdV+QKBgFFn+3RQ6W2kJLUFDij+eilroGVLYAyqTfm5ADsN77QQx9tTNuqQ
-sveFcmxh2qZd5t1Kf6mjwD56luQW/jvAXHk478Gt4VcMbmAN9y9mea6C+cAka0Di
-eJFT5cDG/BFuZcRuejf76etHon+heSITjDgMzXuZ/v87ChQp/vHMdjtNAoGBALd+
-8Obso5Ym3Z+EtilzYpfWMKnZPBeaCZLimfT4bVnWCip1wcbZPAikZA3WuXzovZLI
-xAE+b3peJTI2wOheKT4fPX/VijhUfC+6gk+wWvWnyYkrJWdV+SnmoOKpaVulOzmY
-IQ1wQQ7DudDIxfbYM5tkRXeAsc7AEyB9Ywi7+YTRAoGAGX2dYWg6MF6Abkpfj3g9
-uAxDm+0I4mI0IdVY0ggDXu25a1WcXxfiXj72TSJ61OvpJ8u9vXXJ/2PmjEVk4EBu
-cxxW3ESnQPgMtG3rt2moox4Fq0ylQjjFgBPFjb8byzx4nO8nv58Z8F3gFpp16+Z1
-A2dLDrraaZTyc9iOiAyolD4=
------END PRIVATE KEY-----
-</key>
-<auth-user-pass>
-user3140786
-P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
-</auth-user-pass>
-
-# 3. 🔷 🇷🇺 Тель-Авив _kmjq_
-# = хороший · 9,1 Мбит/с · 734 мс
-#profile-title: base64:8J+UtyDwn4e38J+HuiDQotC10LvRjC3QkNCy0LjQsiBfa21qcV8=
-vless://2e836c85-052f-48fa-9822-c3e2f6dacc4d@in-ru001.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=tel1.vpntype.dev&pbk=bdKmMepXldnwjKHY2P2iDHRHsfMAK1bz55zNUkrQvFM&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A2%D0%B5%D0%BB%D1%8C-%D0%90%D0%B2%D0%B8%D0%B2%20_kmjq_
-
-# 4. 🟪 🇸🇪 Стокгольм _q47x_
-# = хороший · 8,3 Мбит/с · 4118 мс
+# 1. 🟪 🇸🇪 Стокгольм _q47x_
+# = отличный · 11 Мбит/с · 4535 мс
 #profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
 [Interface]
 PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
@@ -235,8 +25,38 @@ Endpoint = sto1.vpntype.dev:4000
 AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 20
 
-# 5. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = хороший · 8,2 Мбит/с · 815 мс
+# 2. 🔷 🇷🇺 Тель-Авив _kmjq_
+# = хороший · 9,8 Мбит/с · 752 мс
+#profile-title: base64:8J+UtyDwn4e38J+HuiDQotC10LvRjC3QkNCy0LjQsiBfa21qcV8=
+vless://2e836c85-052f-48fa-9822-c3e2f6dacc4d@in-ru001.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=tel1.vpntype.dev&pbk=bdKmMepXldnwjKHY2P2iDHRHsfMAK1bz55zNUkrQvFM&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A2%D0%B5%D0%BB%D1%8C-%D0%90%D0%B2%D0%B8%D0%B2%20_kmjq_
+
+# 3. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
+# = хороший · 9,8 Мбит/с · 4865 мс
+#profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
+[Interface]
+PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
+Address = 10.0.3.124/32
+DNS = 8.8.8.8
+Jc = 3
+Jmin = 77
+Jmax = 519
+S1 = 145
+S2 = 149
+S3 = 92
+S4 = 115
+H1 = 511943400
+H2 = 1923611551
+H3 = 1062634608
+H4 = 2026296668
+
+[Peer]
+PublicKey = uiqOON0rv4MOckeNkXK4L8SYoQoDYFGu7gwYRyXjICc=
+Endpoint = ams5.vpntype.dev:2500
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
+# 4. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
+# = хороший · 8,8 Мбит/с · 895 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -333,8 +153,110 @@ user3140786
 ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
+# 5. 🔒 🇷🇺 OpenVPN Франкфурт 2 _xkyn_
+# = хороший · 7,6 Мбит/с · 590 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOINCk0YDQsNC90LrRhNGD0YDRgiAyIF94a3luXw==
+client
+proto udp
+dev tun
+resolv-retry infinite
+nobind
+persist-key
+persist-tun
+remote-cert-tls server
+verify-x509-name server name
+auth SHA256
+auth-user-pass
+cipher AES-128-GCM
+tls-client
+tls-version-min 1.2
+tls-cipher TLS-ECDHE-RSA-WITH-AES-128-GCM-SHA256:TLS-ECDHE-ECDSA-WITH-AES-128-GCM-SHA256
+ignore-unknown-option block-outside-dns
+setenv opt block-outside-dns # Prevent Windows 10 DNS leak
+verb 3
+remote in-ru008.vpntype.dev 8085
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIDHTCCAgWgAwIBAgIUSdDwqsX2cNkbqN57BOsJO4vUZbcwDQYJKoZIhvcNAQEL
+BQAwHjEcMBoGA1UEAwwTZnJhMi52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwOTUw
+NDhaFw0zNjA5MjEwOTUwNDhaMB4xHDAaBgNVBAMME2ZyYTIudnBudHlwZS5kZXYg
+Q0EwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDUNXpWC1bRlVgFjmDN
+DVRqcm3+tQUzDTgTYYf5hzd4ivmvmAJr3j891/fEOXvGyDOSthPP3A9LEls9gsAx
+5rg6lR2/oQ1UWVUPSkO0M5MHSdxf36t3iEUK7sDtF3a4q31hT+cr7iYHoXf/Yc8A
+f9gZhqvXL3vpI5hr7q/TZLVt4OGLm5irJmZGuOhLMRxqZkVacnb/TdrdI2mEMTcK
+VPBWM3Ppu3R7mUO73sLu1Rps5wCIGmk/z9xN3uc3XD3pjNXOqMjvjLUXK1SvGegm
+sNSy+obyV8+F9ZL7yL91+4QbS604rTvEpBI2NbWhtth03OS8Z2lKY7g9mqyiOY9/
+BuwjAgMBAAGjUzBRMB0GA1UdDgQWBBSDhdeC82kvKg11GBPhFqY81hSr4zAfBgNV
+HSMEGDAWgBSDhdeC82kvKg11GBPhFqY81hSr4zAPBgNVHRMBAf8EBTADAQH/MA0G
+CSqGSIb3DQEBCwUAA4IBAQA+39H8ucv1+b8ie+HO1wrU5F9RSmzPJZ43VuUxqF4M
+C5iW1k2I172DqjPT0tn84LuoCSyEM9GGhr+9SU6gOfanhFtzDAtLNKXcegW9VAmF
+uBXmXF2bLllBCwmbNs+ZYRU3X3CLbJGXvoiSyfii6qjSgE20dZTnUhqCSWDDXQk5
+hLE4mcA9TU9olJGi3Tpzphf8VFFC7oRG/O5HGz+40X3XOaKToTUh+qaMZbaliBtW
+xjY1OIVAd7QM1LGmELYYf0fEjP8qBBacMunPDNTt66tfGEvlnQNLlc8jn3Mjrr1z
+do2nH09iTr9ALQw92vZzvCt/wnG6NBl2RvfR+lsV1dwz
+-----END CERTIFICATE-----
+
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+MIIDCzCCAfOgAwIBAgIUWiaT1Tr2fUt6xlTslBC1ZGdnLNMwDQYJKoZIhvcNAQEL
+BQAwHjEcMBoGA1UEAwwTZnJhMi52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwOTUw
+NDhaFw0zNjA5MjEwOTUwNDhaMBExDzANBgNVBAMMBnNlcnZlcjCCASIwDQYJKoZI
+hvcNAQEBBQADggEPADCCAQoCggEBAKZFKxUWSAqpoTIr7pzKSPaA4odFORm/fmIp
+mO0LIy+5LPbmhxi8AJJxAzeY/ti+wJ4BU5H9wJJssv1HdDckhNRrdBYZVPDwMYH/
+In8wPaMPMSvYVf7TOBdWVz3VcZDY9Ih0xmokm07ZTjIsvNvdDWpy5UD+QxAGiD0Y
+E1zDmB3Cr1m319WmNTCGkDAT8FvI6l+oiDm/x8Azjz6jvblCqby1qdyhoAAeOkIM
+YSnTrTlNOqJl07IhlYESilMdQzyxN5L+AC2dGprXBe/pGesXHBrQVCCeUpOhHfia
+bUnQanoZBSeEDuzZU0U4cXUWxn4UIWbu3BjoGvQS3Wyn+5gumrECAwEAAaNOMEww
+CQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwHQYD
+VR0OBBYEFDgtv6WUZRRLovmWHFjTJzopepX8MA0GCSqGSIb3DQEBCwUAA4IBAQBR
+73SqL1LnnfztH6p5ZHZRLYNtTGngzOD2yg5pdOa7DdOBKbpTvA/ZvaDp1Nolvaon
+N+iSp5evBnU8sE6f3i2XnybWpD2o0POXTKtbCNjoPiTdYEi1IZ8Q0ynNZOFI45Sc
+C6uMEfFHTePETNcq60yzOvN0qegb12YqPOUvOEO4TIkL+wa7Dpxfc7OHwtQ4Civd
+0ibU6AkVb+a7VNMnopAY+Q8FW91czOG+LdZ/raxVTlA94pqR1I7G2IVklgFjrlYA
+j7+xmxUOzmE1Iy/opbfDWETQgFB4AyRFa7RGHNY3uxxtpif4qDID6Op2WwpBpJX7
+wfu/pCUT6HQXrAU+b/wo
+-----END CERTIFICATE-----
+
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCmRSsVFkgKqaEy
+K+6cykj2gOKHRTkZv35iKZjtCyMvuSz25ocYvACScQM3mP7YvsCeAVOR/cCSbLL9
+R3Q3JITUa3QWGVTw8DGB/yJ/MD2jDzEr2FX+0zgXVlc91XGQ2PSIdMZqJJtO2U4y
+LLzb3Q1qcuVA/kMQBog9GBNcw5gdwq9Zt9fVpjUwhpAwE/BbyOpfqIg5v8fAM48+
+o725Qqm8tancoaAAHjpCDGEp0605TTqiZdOyIZWBEopTHUM8sTeS/gAtnRqa1wXv
+6RnrFxwa0FQgnlKToR34mm1J0Gp6GQUnhA7s2VNFOHF1FsZ+FCFm7twY6Br0Et1s
+p/uYLpqxAgMBAAECggEBAJBOmAXFQOGAOBeDaaVLK+hGFFWzDsv6F4a6869Ia1GQ
+NiZUDgy5nwV6cIBgmU8kv6hjHlUnF2v+S5rn2UXCvEZgvHAxrDcxQMbC2P3qsJRF
+KzgSmxB/4b7fgPh5uAcvRYzpTQvymZjloaiKi5+HS42ICtFN3IacJMJhkuyAFhY8
+6/d03XBv6/vIGL5Q886aFbcN7LaAKuo6DR3pFYZdxtA2gKFxTYNEcuQOKQAYypAf
+9DLuhi5JGxdEyqEBewGpESsr8pWNr+/GxQ1jlaCddP6ClSxRh5+dHG/QhD8dlYqe
+jZbua3reByxnlX4sjjZ02F5F7ghKAGAeKi3K3mTvWsECgYEA1edAOadpdFpk58EV
+usjndyqdG5K09BLQE4pmjJrtxOVOgRaXXn5qDfKoy90LDqyh5Qa+6EXmF3O9E4Go
+0axVjUquXzN+YlrXXgSJ6qydjOoiLzNXrVfzniKSmIi1wJD4KLfWPFDnnwwsFKD0
+CSuJ4ZajvMU30RuGd1Ch6VUfIm8CgYEAxv4X5JVw+j+ufdiXAfGVvyyH6jhgAoKF
+AeWuz2bVA75Ieoro/cumiQW3fVP6CwfC3NUIYcBqsIfA5Xkvw0hUF1xFac9FpzHa
+sUMdWkmx2M3GUs2Pkzmj3hzU1C4Mh07vEHnHTcdS+2Uf8O4M77d8bau4Kf4aZOBn
+e5ZGrr5IJN8CgYBlaHLcYm/uR4SbEsEYgnKp3jwJfG3pYJnhCbZAZprew8+KB4nP
+tKLW5fn8XFkHpfRCvgX33FuPNsGm48uDS+5rQ8KTQ7hhLKv52LEB3r/6tG1sbyzb
+81x91eomAnoYRyI/O5iHk9ubXYvwY7YOOuPtXRtXPTCPJDuFiWaZVk+iZQKBgDxD
+IOs5kpBGjspPuFN/XPEbREHbNsAr1Knha9Ileyb6DisGPE73yIRAdfP/ZX7Hp+yG
+m1Y3FlhFlFYqIBvMoKK+b8r+WUKr52W9RHteS/yzPHdBB1T3pLeUFaP4GhU0A1QC
+/SeB0JCPbF/jR4mlEIqJ8WjOKiIYj14vAVLUDzcTAoGAA2TqViUhKnR1CrSV11z5
+aojcTnKOaLzCo37ny0FojG70yzsH1iTS/AdiaewVGGhDmx0a40EHrObM30X2RGA9
++dF+Qs1kAhsawElyfkciQEzXeLXUAFCgUc/p8Gs4kplSlYKewI2/pLnzzSVC3lrk
+6J77BS72K9M13iz5KKSEfIM=
+-----END PRIVATE KEY-----
+
+</key>
+<auth-user-pass>
+user3140786
+WlSHpXYmE1Ufxyr0x7Qt5XR0rZqDRn2g
+</auth-user-pass>
+
 # 6. 🔒 🇺🇸 OpenVPN in-ru001:1194 _djgx_
-# = хороший · 7,2 Мбит/с · 1220 мс
+# = хороший · 7,3 Мбит/с · 945 мс
 #profile-title: base64:8J+UkiDwn4e68J+HuCBPcGVuVlBOIGluLXJ1MDAxOjExOTQgX2RqZ3hf
 client
 proto udp
@@ -436,41 +358,221 @@ user3140786
 AKk4rDhrltBbelUxMuIgwYDxITm80u7q
 </auth-user-pass>
 
-# 7. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
-# = хороший · 6,5 Мбит/с · 4888 мс
-#profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
-[Interface]
-PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
-Address = 10.0.3.124/32
-DNS = 8.8.8.8
-Jc = 3
-Jmin = 77
-Jmax = 519
-S1 = 145
-S2 = 149
-S3 = 92
-S4 = 115
-H1 = 511943400
-H2 = 1923611551
-H3 = 1062634608
-H4 = 2026296668
+# 7. 🔒 🇷🇺 OpenVPN Лондон _vgwq_
+# = хороший · 6,6 Мбит/с · 468 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOINCb0L7QvdC00L7QvSBfdmd3cV8=
+client
+proto udp
+dev tun
+resolv-retry infinite
+nobind
+persist-key
+persist-tun
+remote-cert-tls server
+verify-x509-name server name
+auth SHA256
+auth-user-pass
+cipher AES-128-GCM
+tls-client
+tls-version-min 1.2
+tls-cipher TLS-ECDHE-RSA-WITH-AES-128-GCM-SHA256:TLS-ECDHE-ECDSA-WITH-AES-128-GCM-SHA256
+ignore-unknown-option block-outside-dns
+setenv opt block-outside-dns # Prevent Windows 10 DNS leak
+verb 3
+remote in-ru001.vpntype.dev 5000
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIDHTCCAgWgAwIBAgIUfBq/J460LhudJXYXBDSz2M/RGD0wDQYJKoZIhvcNAQEL
+BQAwHjEcMBoGA1UEAwwTbG9uMS52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwNzM4
+MjJaFw0zNjA5MjEwNzM4MjJaMB4xHDAaBgNVBAMME2xvbjEudnBudHlwZS5kZXYg
+Q0EwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC2dgtFSIVJS9PaerNK
+RERhXoBEyfC70w2ixpQYx2pZQ9IZloDGQ3j97UiNl0xHhnl82Gjgmph+EetK21HC
+qYQ3ydefXIfb9ciY8ys4QoS8T9iFGttXQb/AkR+xW6unxi6UcG50L+U5CJ/9AtlY
+HdBDguw9zD8e2Z12OpHTVfn04T/7gnmbfp3Q7ezcn1OiZ5mxzdnWl8kdffMFd0NG
+B4UsfuoL54hNJxbpZIp1Lk5Ghmvs9vlA1uJUnedoBlUqAzIlhT1WjQuD/9hSNNwQ
+7sL1/tm8h5SCQfOK/JYN/cpskFXVhs8h4qOpRAT2Y4VlR1t1mf2GxwvSNsDgJTZt
+TbInAgMBAAGjUzBRMB0GA1UdDgQWBBT2OF+NV88E8AjrQ5HC3S2UXmZidTAfBgNV
+HSMEGDAWgBT2OF+NV88E8AjrQ5HC3S2UXmZidTAPBgNVHRMBAf8EBTADAQH/MA0G
+CSqGSIb3DQEBCwUAA4IBAQBBsVx+2HlpO8JsmIW1wTNtSz5PnoUmwukz4mQGA559
+ve3p6KPpyXRdMlFGAc/r/Ibr69L1ZIv2AaOnvqaR9rIHtMdsXAuA/HLWe4fsIwVh
+AaGXDVPutsle0YFty6v7TN6BT/5euE+YpASD5MI0yu903DN3IQaF6/Bh9dbpF96R
+zjZFNMgexbrZv69m8RO9WYVYKZJbsUTdAheq5OJ7lfr9cE0ifw6jLcZfoGHnP7oi
+xqNqhpFkEQYUf6mjlvn2wYielXr2WUNdbPguY33+n4VgqDPH0Et2a5DRCpahh82V
+TFHQFY6lhInORdvD2BBHBayvCShiHOlP12AOdAbi0Z9T
+-----END CERTIFICATE-----
 
-[Peer]
-PublicKey = uiqOON0rv4MOckeNkXK4L8SYoQoDYFGu7gwYRyXjICc=
-Endpoint = ams5.vpntype.dev:2500
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+MIIDCzCCAfOgAwIBAgIUBSJTshNMxFSomoFBUVj+rEQ120kwDQYJKoZIhvcNAQEL
+BQAwHjEcMBoGA1UEAwwTbG9uMS52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwNzM4
+MjJaFw0zNjA5MjEwNzM4MjJaMBExDzANBgNVBAMMBnNlcnZlcjCCASIwDQYJKoZI
+hvcNAQEBBQADggEPADCCAQoCggEBAM2JAvP6P60I5BYonFreK4SFoGEff4ld2NZG
+tiMKEddGJWLT1UW5Edahqs/VNC2RZFlq5WYInDytwRMgqE8vL4fAQCE3+cUCxi2h
+phS5fAbXCXSQbeHBynGTFKQswZCChVDP1HJWP5l6vpKT2wvtxUbGw48RPQESzqFs
+CcDbjwFpNqJCm5u7dDOh4jHJVS/q8tDd9WTBbmQDGVEJmtJBm8CXnFh/y7Xucwu2
+4ewIG2ueUtVHN3itDwpR8YmYOIwpa0amtKlgZI6JQeW5YZBP16x01GnSyGXaH5WJ
+I6svjScUMPAaDYWtbGOQC0D8L7pHXHTjx6+vdKPHApy+dSoCyL8CAwEAAaNOMEww
+CQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwHQYD
+VR0OBBYEFHtnnoYaiilLpoaGqdTYp02RcHEUMA0GCSqGSIb3DQEBCwUAA4IBAQCG
+zGs+gx5nlNz70fTOUGo2Z5Y3Kqqxm2nqFTqT5mwLewVCjWCVo9YeRgWEEZgAQT4R
+TVzUbPSP/eCt211Tc4hCq5g8MLUnRmCrgamPyJtxnhc5NkpxeBZV9AOliiXkFRws
+R8JPSOKnMKWXo5Q+JkmfQzFI9KeRFdTb1jcO7nRihvbJP1jJfut0Xr1MBVY0ys0M
+p+3YoGgcFNV26TkA9cTHtP1YJNXcD06KObKFEKYJcLwUnvws6M2gfNZnLJBfaCIY
+YKGStVgEJTPvbzuxuaOJXFR74T0YumMhLyAZEk2k/KY+yWi2jcrnhMPj7VI+M2It
+BGASqM8e8SNaDLl6YZeT
+-----END CERTIFICATE-----
 
-# 8. 🕶️ 🇨🇦 VPNTYPE Bangalore 2 _njw8_
-# = медленный · 2,9 Мбит/с · 881 мс
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDNiQLz+j+tCOQW
+KJxa3iuEhaBhH3+JXdjWRrYjChHXRiVi09VFuRHWoarP1TQtkWRZauVmCJw8rcET
+IKhPLy+HwEAhN/nFAsYtoaYUuXwG1wl0kG3hwcpxkxSkLMGQgoVQz9RyVj+Zer6S
+k9sL7cVGxsOPET0BEs6hbAnA248BaTaiQpubu3QzoeIxyVUv6vLQ3fVkwW5kAxlR
+CZrSQZvAl5xYf8u17nMLtuHsCBtrnlLVRzd4rQ8KUfGJmDiMKWtGprSpYGSOiUHl
+uWGQT9esdNRp0shl2h+ViSOrL40nFDDwGg2FrWxjkAtA/C+6R1x048evr3SjxwKc
+vnUqAsi/AgMBAAECggEAN8bbx0v9Jb8I7r58l+g81QzSVikPGj8ejh/IY7/i0ZHW
+qXglI3Oy1JUw3o/URh1zpxRsRoFFrO3WPJObOUnr0yIoBRvEq2MyVsXMZUlk0BJh
+HYHoX+CQSLwKWPdQXCAff6u20oR3Y/Y8a1i2lAklhSyBe3zJGlZ5PrMr/mtW5qGi
+zjfHOFhn3QrlKCkJsAuFvpqnjlczjr+DxArRCcRtlwwNwQ89Q6vBCLhlN/MUnpPg
+6E/06tW7dlE+Ymd0gNX6brGxbx9eG1kuLojVy9qVb0Vnz+dcXj7JkAOdaCLAE8SE
+pBYacD7L6EVUaBtPgXVooE/meAG4mFzwXiVYF9DpOQKBgQD7Tsyq7avF6HM2fLmd
+S3Jrxq27PKcvFwPVKiRydhvsC0RmJRnvt1RVxPE+56PWWBX1ZvdRGVgMWhCZACfa
+9YRxsLWh0vRvx2WiwJ/Ezz458xtGvGJy3PXd6daTHmAqaSsnC5QQ1YJeD5SHvWvH
+stc6apXSDcw+La51CtuwwlGY2wKBgQDRX22g4ID1tgTpEZk+BBd8Mv106eT9iNyC
+5wUY3QpGVhWFcF8h84+53RV/FZpPylwq/bVndk9oKqN5nqTRt16rh+uD/h+mQwo1
+Vm22bGWdwUEndc2L9vYjB0VDh9AlQcftHCzDubj3OXcMijuO9EQoWVIjD8i/ZESs
+yiC+t5Cy7QKBgH1NlAUiDkTWmyOu2snQBZQxcwxpuJ5lJlcR9SxRMajnEUqw8xaw
+XU+KrBMGYo2MTB6ZIXWBYoJ+Icp35mdphYk+Z8HxMknNrSKSUtdJ0igIzC/f3GKT
+Q9BLON8QBTkASTDluAUQwDjwIcnwq53d0SziWiNrF8xk8JiROmsO6KqDAoGABldu
+mZ3TKh4OPgTzcEZtc6yTsrPW5Lr9etWGeP9Q7Vp0ImuJ5hxbcRS6LvQ3jU0ix4aR
+tQWHWC9abjeY5GU6b9WZE5Fh4gZLy9vHTOwxk7qjv48435FmWR9CQM5fRpGcfZkJ
+3g/FA2/xJCcXsLfDTLmP3FIBEZL25YjlvwEOV+0CgYEA6jllJaqciElDWPPVbEf4
+ZrrjesdmDH51qwbKHHb2tMJFi537ihUazNN89YBkCecLUgGlqRQlku0DuEKEtDWf
+Eg04zkeazBez23mb4RqqrFsJWfc38qEz9ogqKyZgm0SVvuJ/HrenJVCRzdzvXyMh
+csDF5MshI0OxYzpswVUafqQ=
+-----END PRIVATE KEY-----
+
+</key>
+<auth-user-pass>
+user3140786
+fBMOkhNQvDDUrVXyRWLusEE86JNIUd3I
+</auth-user-pass>
+
+# 8. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
+# = хороший · 6,1 Мбит/с · 458 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
+client
+proto udp
+dev tun
+resolv-retry infinite
+nobind
+persist-key
+persist-tun
+remote-cert-tls server
+verify-x509-name server name
+auth SHA256
+auth-user-pass
+cipher AES-128-GCM
+tls-client
+tls-version-min 1.2
+tls-cipher TLS-ECDHE-RSA-WITH-AES-128-GCM-SHA256:TLS-ECDHE-ECDSA-WITH-AES-128-GCM-SHA256
+ignore-unknown-option block-outside-dns
+setenv opt block-outside-dns
+verb 3
+
+remote in-ru008.vpntype.dev 3003
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIDSzCCAjOgAwIBAgIULm9mbbwNkMdgN5xEZa0BtWcPoLMwDQYJKoZIhvcNAQEL
+BQAwFjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0EwHhcNMjYwODA3MDYzNjUwWhcNMzYw
+ODA0MDYzNjUwWjAWMRQwEgYDVQQDDAtFYXN5LVJTQSBDQTCCASIwDQYJKoZIhvcN
+AQEBBQADggEPADCCAQoCggEBAJ4RiH71MIL7qTjiuMykwW+VTYaNSzubDmV25029
+/jqkzJWHoDAJGPvq+g85wVK4w0S6scmiIYigy0Qevct8AsUsnJmqnGlNNKiLJUB5
+2FxWXozWZcZ3kohl+MaEQ+r6ZCiKycxAt6mkbF1UNjaTsoSMkdbXiESVOxD4vJtp
+nYRn3GAOkcRzsGIFkii6GJ6FQARr0hy2GlLNnZcA1sfHKSDVOgh2qh3FGqUA37ui
+ro/uAbFpemcJo80dUETOv/fKHGZWx+On8KchE6dmOKqoZOhNn+rFYFh2L77rH4Zo
+0Xb3C77B+MAP7p9kRTnTT2qH9yJ1goYyecd1FtubOMVr0GMCAwEAAaOBkDCBjTAd
+BgNVHQ4EFgQURE36PpK6bMdlaSUFOX9UgANmAeQwUQYDVR0jBEowSIAURE36PpK6
+bMdlaSUFOX9UgANmAeShGqQYMBYxFDASBgNVBAMMC0Vhc3ktUlNBIENBghQub2Zt
+vA2Qx2A3nERlrQG1Zw+gszAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkq
+hkiG9w0BAQsFAAOCAQEAQhH3yBEpSnqoDy3mvjXIiNf5wmfeDQHKREgJ7sim4QBP
+bAylg12OGssBH4p/EyA5fAoPIa5PaVaCcp2kBpfjWa/VTfeSM6Kc4xpJI2HdHXtm
+Xf+Idcvgg7GbulYJynQFf/5bq7b0FjlvuQFISS5gwfpXFYTF2N90xQSUqJmte68P
+zhE9BeBI2ktHo5EIWpDKa3BcYyDGVnIiS3E5ii7nlJQx/Y/xd5ZqilajTg2F6PZf
+4nnsQvelLuaV6AdvF9C0e0eICRbh971hnyF5f5zKEFTViWWi5OZNg0YwXiiQM6D5
+NGC10GCuCUCL1P4t+Gh3fEeALWZNzPusl92h3puj8w==
+-----END CERTIFICATE-----
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+MIIDbzCCAlegAwIBAgIRAK6iUuPlZk0tBBN0IsZYW4swDQYJKoZIhvcNAQELBQAw
+FjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0EwHhcNMjYwODA3MDYzNjUyWhcNMjgxMTA5
+MDYzNjUyWjArMSkwJwYDVQQDDCBTZExSQzc1R01mMzNnQ0lIcWhPMzZma0JPNFJC
+a1JuQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMGyx0hWXBQGF88C
+5xNiXHGfE6EEedW7JMp/g5qujwTwOC7XABY4kvw+pHFIbMnk6+fRl3CgfbmX5y3r
+pcL9CGW2cQux6u562vyC2POnG3q+p5o1PEbDjW+U0zNwmG+U2s8IsBvanZnWG9FY
+ZGFm/4HnavysWMYhzGjdWAQriLuyo3bTS6I1rWAMngZTu6RbYSUx/szzPqpzKJTK
+761/3M4CXXu2GEfyZeLYdX4OO9WbFEbDjmnf2UJXjfUOGmlmLmKpSvhS8qhSDab7
+ylPnnAKsm2f3N+6xoNkz+8y3fmfuCr81MMKa6HXQ/NS3Ny+ImT1ZXW1FOmxM41bB
+EYmv2R8CAwEAAaOBojCBnzAJBgNVHRMEAjAAMB0GA1UdDgQWBBT5GKI4vMgbC7zK
+fWY86dx2FKQgdTBRBgNVHSMESjBIgBRETfo+krpsx2VpJQU5f1SAA2YB5KEapBgw
+FjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0GCFC5vZm28DZDHYDecRGWtAbVnD6CzMBMG
+A1UdJQQMMAoGCCsGAQUFBwMCMAsGA1UdDwQEAwIHgDANBgkqhkiG9w0BAQsFAAOC
+AQEAesltoVAx5u1VmwodUWxG8DCiqxgNPpcesEKYWJmxXaaqk8CcsJeMkkq6Unuj
+/agSb80coK/8KuN9nxZxuIEbV+/hn2yG37TT3esACQ600OBomvDYEaTuhbol9VG/
+MIwctzXl/2JGvx8vluEAzjroz0VINxhVFHxbZ8Z2jvf1oql8otSW0FQuih4eMZUU
+KTkDGAT+AyxbBuWyqBfViIkBRWuivz/0uV8fUPWuYkSecrROUD7Ts7mK9QwTBeGP
+lkIQSZrgiAVklRYH0rHh9FSQ1Vakf+UCSwlH56x+o7vjua6cdAGJhh305R5zoAGk
+oE3SAcIoK9eiha2LH8/3VkwPtg==
+-----END CERTIFICATE-----
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDBssdIVlwUBhfP
+AucTYlxxnxOhBHnVuyTKf4Oaro8E8Dgu1wAWOJL8PqRxSGzJ5Ovn0ZdwoH25l+ct
+66XC/QhltnELseruetr8gtjzpxt6vqeaNTxGw41vlNMzcJhvlNrPCLAb2p2Z1hvR
+WGRhZv+B52r8rFjGIcxo3VgEK4i7sqN200uiNa1gDJ4GU7ukW2ElMf7M8z6qcyiU
+yu+tf9zOAl17thhH8mXi2HV+DjvVmxRGw45p39lCV431DhppZi5iqUr4UvKoUg2m
++8pT55wCrJtn9zfusaDZM/vMt35n7gq/NTDCmuh10PzUtzcviJk9WV1tRTpsTONW
+wRGJr9kfAgMBAAECggEATbRds8xJRhMnq/k7IBCei0pIwpicE7zuxnmfHweWAmIn
+98pyk3eAp8ati3CFi/zVEnuHaDxKE5E3wbk+F1oQ61TkRs/KMn+AqDoJtL0+DeC8
+NeXTV4QNkky+6WzrCiBKIzIWDCaIgPVe1X3DTzvVlpRy3Ah72Igoi4z4STv5r2oI
+6QecDcsFO8x8ouMw58chBk0JjbE7Xjy4K9RmEkx+DOgbx/WPugHsttoI7n2p1QyB
+yHXubQeHPDs45JB5cRSJgWRdGbCvduCyVC4Wq8ztE8S2sjGmaidEQ7y37/eccgTu
+Tb/Du0aPgncpC25dDSr4kiDjy/yDnpTfEijGHNPm8QKBgQDj5ihrvZMypgbK8DjX
+36paIMhZL/pQYTk8l+S/1RNVf79k7KsujyP67jJHkJ9PjQQJjPgP9ZwpUsv0V2wB
+0mErFFQwLYZR54UiUb7W4PoVcNXYTlXWBsu/fFOZK6+E799P2orGyXPitblC2/yg
+fy7dehQrYug9WTniQZptyTEN1wKBgQDZlQtNDXi+4P5fEvOuHec0+3QxlnDabWij
+BZu/RuL80duiJASdt70WnUyl8VeC/RMuyGdHs9HCf0LzJrCnL3cHjVVN6WzBFbUA
+tQ665YJSEeACBcrbXAlM0ntz8d0i+22ErgUe6zI7ZuTGzyWsYMwvzLh5fjkK8vTN
+iyDGdYdV+QKBgFFn+3RQ6W2kJLUFDij+eilroGVLYAyqTfm5ADsN77QQx9tTNuqQ
+sveFcmxh2qZd5t1Kf6mjwD56luQW/jvAXHk478Gt4VcMbmAN9y9mea6C+cAka0Di
+eJFT5cDG/BFuZcRuejf76etHon+heSITjDgMzXuZ/v87ChQp/vHMdjtNAoGBALd+
+8Obso5Ym3Z+EtilzYpfWMKnZPBeaCZLimfT4bVnWCip1wcbZPAikZA3WuXzovZLI
+xAE+b3peJTI2wOheKT4fPX/VijhUfC+6gk+wWvWnyYkrJWdV+SnmoOKpaVulOzmY
+IQ1wQQ7DudDIxfbYM5tkRXeAsc7AEyB9Ywi7+YTRAoGAGX2dYWg6MF6Abkpfj3g9
+uAxDm+0I4mI0IdVY0ggDXu25a1WcXxfiXj72TSJ61OvpJ8u9vXXJ/2PmjEVk4EBu
+cxxW3ESnQPgMtG3rt2moox4Fq0ylQjjFgBPFjb8byzx4nO8nv58Z8F3gFpp16+Z1
+A2dLDrraaZTyc9iOiAyolD4=
+-----END PRIVATE KEY-----
+</key>
+<auth-user-pass>
+user3140786
+P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
+</auth-user-pass>
+
+# 9. 🕶️ 🇨🇦 VPNTYPE Bangalore 2 _njw8_
+# = хороший · 5,9 Мбит/с · 904 мс
 #profile-title: base64:8J+Vtu+4jyDwn4eo8J+HpiBWUE5UWVBFIEJhbmdhbG9yZSAyIF9uanc4Xw==
 ss://YWVzLTI1Ni1nY206U3hOWHJGbkxPS1Vsczgzbg==@in-ru008.vpntype.dev:8388#%F0%9F%95%B6%EF%B8%8F%20%F0%9F%87%A8%F0%9F%87%A6%20VPNTYPE%20Bangalore%202%20_njw8_
 
-# 9. 🔷 🇸🇬 Сингапур _mxwm_
-# = медленный · 1,7 Мбит/с · 1373 мс
+# 10. 🔷 🇸🇬 Сингапур _mxwm_
+# = медленный · 2,0 Мбит/с · 1546 мс
 #profile-title: base64:8J+UtyDwn4e48J+HrCDQodC40L3Qs9Cw0L/Rg9GAIF9teHdtXw==
 vless://6cad9f5a-4437-4e15-b2ca-1783e229833b@in-ru003.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=sin1.vpntype.dev&pbk=ZlW8rc64laEfG16E75Fp9w3dpfEXPmJ1xyTyJzi5OAw&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20_mxwm_
 
-# 10. 🔷 🇷🇺 Амстердам 5 _nk7e_
-#profile-title: base64:8J+UtyDwn4e38J+HuiDQkNC80YHRgtC10YDQtNCw0LwgNSBfbms3ZV8=
-vless://55581a09-172f-4037-818a-3a8cc14d5fe9@ams5.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ams5.vpntype.dev&pbk=nSYRDW812WuQdMHklUkuh8l_ujCfSe1_Ivpa2XkJxx0&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%90%D0%BC%D1%81%D1%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BC%205%20_nk7e_
+# 11. 🔷 🇳🇱 Амстердам 5 _nk7e_
+#profile-title: base64:8J+UtyDwn4ez8J+HsSDQkNC80YHRgtC10YDQtNCw0LwgNSBfbms3ZV8=
+vless://55581a09-172f-4037-818a-3a8cc14d5fe9@ams5.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ams5.vpntype.dev&pbk=nSYRDW812WuQdMHklUkuh8l_ujCfSe1_Ivpa2XkJxx0&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B3%F0%9F%87%B1%20%D0%90%D0%BC%D1%81%D1%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BC%205%20_nk7e_
