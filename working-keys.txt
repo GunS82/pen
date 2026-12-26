@@ -1,12 +1,62 @@
 # Ручки для дверей
 
-# 1. 🔷 🇷🇺 Астана _f37n_
-# = отличный · 11 Мбит/с · 619 мс
-#profile-title: base64:8J+UtyDwn4e38J+HuiDQkNGB0YLQsNC90LAgX2YzN25f
-vless://24f1aacc-ffdd-4c4c-a5ec-6a557503a2e9@ast1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ast1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%20_f37n_
+# 1. 🟪 🇸🇪 Стокгольм _q47x_
+# = отличный · 10 Мбит/с · 4367 мс
+#profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
+[Interface]
+PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
+Address = 10.0.2.99/32
+DNS = 8.8.8.8
+Jc = 9
+Jmin = 91
+Jmax = 203
+S1 = 27
+S2 = 49
+S3 = 91
+S4 = 84
+H1 = 189350492
+H2 = 431522061
+H3 = 998342375
+H4 = 1022251435
 
-# 2. 🔒 🇨🇦 OpenVPN in-ru004:5050 _chsc_
-# = хороший · 8,7 Мбит/с · 1444 мс
+[Peer]
+PublicKey = e6blVx+SmVlVd++qcCpNV/7iStWKWeSj4ZeORe3qUnw=
+Endpoint = sto1.vpntype.dev:4000
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
+# 2. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
+# = хороший · 9,5 Мбит/с · 5130 мс
+#profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
+[Interface]
+PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
+Address = 10.0.3.124/32
+DNS = 8.8.8.8
+Jc = 3
+Jmin = 77
+Jmax = 519
+S1 = 145
+S2 = 149
+S3 = 92
+S4 = 115
+H1 = 511943400
+H2 = 1923611551
+H3 = 1062634608
+H4 = 2026296668
+
+[Peer]
+PublicKey = uiqOON0rv4MOckeNkXK4L8SYoQoDYFGu7gwYRyXjICc=
+Endpoint = ams5.vpntype.dev:2500
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 20
+
+# 3. 🔷 🇷🇺 Тель-Авив _kmjq_
+# = хороший · 9,5 Мбит/с · 1407 мс
+#profile-title: base64:8J+UtyDwn4e38J+HuiDQotC10LvRjC3QkNCy0LjQsiBfa21qcV8=
+vless://2e836c85-052f-48fa-9822-c3e2f6dacc4d@in-ru001.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=tel1.vpntype.dev&pbk=bdKmMepXldnwjKHY2P2iDHRHsfMAK1bz55zNUkrQvFM&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A2%D0%B5%D0%BB%D1%8C-%D0%90%D0%B2%D0%B8%D0%B2%20_kmjq_
+
+# 4. 🔒 🇨🇦 OpenVPN in-ru004:5050 _chsc_
+# = хороший · 8,6 Мбит/с · 1522 мс
 #profile-title: base64:8J+UkiDwn4eo8J+HpiBPcGVuVlBOIGluLXJ1MDA0OjUwNTAgX2Noc2Nf
 client
 proto udp
@@ -104,8 +154,110 @@ user3140786
 Qd6eFazihFOrFGj882sG35cYphzE44MW
 </auth-user-pass>
 
-# 3. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
-# = хороший · 8,6 Мбит/с · 1037 мс
+# 5. 🔒 🇷🇺 OpenVPN Франкфурт 2 _xkyn_
+# = хороший · 8,2 Мбит/с · 4606 мс
+#profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOINCk0YDQsNC90LrRhNGD0YDRgiAyIF94a3luXw==
+client
+proto udp
+dev tun
+resolv-retry infinite
+nobind
+persist-key
+persist-tun
+remote-cert-tls server
+verify-x509-name server name
+auth SHA256
+auth-user-pass
+cipher AES-128-GCM
+tls-client
+tls-version-min 1.2
+tls-cipher TLS-ECDHE-RSA-WITH-AES-128-GCM-SHA256:TLS-ECDHE-ECDSA-WITH-AES-128-GCM-SHA256
+ignore-unknown-option block-outside-dns
+setenv opt block-outside-dns # Prevent Windows 10 DNS leak
+verb 3
+remote in-ru008.vpntype.dev 8085
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIDHTCCAgWgAwIBAgIUSdDwqsX2cNkbqN57BOsJO4vUZbcwDQYJKoZIhvcNAQEL
+BQAwHjEcMBoGA1UEAwwTZnJhMi52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwOTUw
+NDhaFw0zNjA5MjEwOTUwNDhaMB4xHDAaBgNVBAMME2ZyYTIudnBudHlwZS5kZXYg
+Q0EwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDUNXpWC1bRlVgFjmDN
+DVRqcm3+tQUzDTgTYYf5hzd4ivmvmAJr3j891/fEOXvGyDOSthPP3A9LEls9gsAx
+5rg6lR2/oQ1UWVUPSkO0M5MHSdxf36t3iEUK7sDtF3a4q31hT+cr7iYHoXf/Yc8A
+f9gZhqvXL3vpI5hr7q/TZLVt4OGLm5irJmZGuOhLMRxqZkVacnb/TdrdI2mEMTcK
+VPBWM3Ppu3R7mUO73sLu1Rps5wCIGmk/z9xN3uc3XD3pjNXOqMjvjLUXK1SvGegm
+sNSy+obyV8+F9ZL7yL91+4QbS604rTvEpBI2NbWhtth03OS8Z2lKY7g9mqyiOY9/
+BuwjAgMBAAGjUzBRMB0GA1UdDgQWBBSDhdeC82kvKg11GBPhFqY81hSr4zAfBgNV
+HSMEGDAWgBSDhdeC82kvKg11GBPhFqY81hSr4zAPBgNVHRMBAf8EBTADAQH/MA0G
+CSqGSIb3DQEBCwUAA4IBAQA+39H8ucv1+b8ie+HO1wrU5F9RSmzPJZ43VuUxqF4M
+C5iW1k2I172DqjPT0tn84LuoCSyEM9GGhr+9SU6gOfanhFtzDAtLNKXcegW9VAmF
+uBXmXF2bLllBCwmbNs+ZYRU3X3CLbJGXvoiSyfii6qjSgE20dZTnUhqCSWDDXQk5
+hLE4mcA9TU9olJGi3Tpzphf8VFFC7oRG/O5HGz+40X3XOaKToTUh+qaMZbaliBtW
+xjY1OIVAd7QM1LGmELYYf0fEjP8qBBacMunPDNTt66tfGEvlnQNLlc8jn3Mjrr1z
+do2nH09iTr9ALQw92vZzvCt/wnG6NBl2RvfR+lsV1dwz
+-----END CERTIFICATE-----
+
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+MIIDCzCCAfOgAwIBAgIUWiaT1Tr2fUt6xlTslBC1ZGdnLNMwDQYJKoZIhvcNAQEL
+BQAwHjEcMBoGA1UEAwwTZnJhMi52cG50eXBlLmRldiBDQTAeFw0yNjA5MjQwOTUw
+NDhaFw0zNjA5MjEwOTUwNDhaMBExDzANBgNVBAMMBnNlcnZlcjCCASIwDQYJKoZI
+hvcNAQEBBQADggEPADCCAQoCggEBAKZFKxUWSAqpoTIr7pzKSPaA4odFORm/fmIp
+mO0LIy+5LPbmhxi8AJJxAzeY/ti+wJ4BU5H9wJJssv1HdDckhNRrdBYZVPDwMYH/
+In8wPaMPMSvYVf7TOBdWVz3VcZDY9Ih0xmokm07ZTjIsvNvdDWpy5UD+QxAGiD0Y
+E1zDmB3Cr1m319WmNTCGkDAT8FvI6l+oiDm/x8Azjz6jvblCqby1qdyhoAAeOkIM
+YSnTrTlNOqJl07IhlYESilMdQzyxN5L+AC2dGprXBe/pGesXHBrQVCCeUpOhHfia
+bUnQanoZBSeEDuzZU0U4cXUWxn4UIWbu3BjoGvQS3Wyn+5gumrECAwEAAaNOMEww
+CQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwHQYD
+VR0OBBYEFDgtv6WUZRRLovmWHFjTJzopepX8MA0GCSqGSIb3DQEBCwUAA4IBAQBR
+73SqL1LnnfztH6p5ZHZRLYNtTGngzOD2yg5pdOa7DdOBKbpTvA/ZvaDp1Nolvaon
+N+iSp5evBnU8sE6f3i2XnybWpD2o0POXTKtbCNjoPiTdYEi1IZ8Q0ynNZOFI45Sc
+C6uMEfFHTePETNcq60yzOvN0qegb12YqPOUvOEO4TIkL+wa7Dpxfc7OHwtQ4Civd
+0ibU6AkVb+a7VNMnopAY+Q8FW91czOG+LdZ/raxVTlA94pqR1I7G2IVklgFjrlYA
+j7+xmxUOzmE1Iy/opbfDWETQgFB4AyRFa7RGHNY3uxxtpif4qDID6Op2WwpBpJX7
+wfu/pCUT6HQXrAU+b/wo
+-----END CERTIFICATE-----
+
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCmRSsVFkgKqaEy
+K+6cykj2gOKHRTkZv35iKZjtCyMvuSz25ocYvACScQM3mP7YvsCeAVOR/cCSbLL9
+R3Q3JITUa3QWGVTw8DGB/yJ/MD2jDzEr2FX+0zgXVlc91XGQ2PSIdMZqJJtO2U4y
+LLzb3Q1qcuVA/kMQBog9GBNcw5gdwq9Zt9fVpjUwhpAwE/BbyOpfqIg5v8fAM48+
+o725Qqm8tancoaAAHjpCDGEp0605TTqiZdOyIZWBEopTHUM8sTeS/gAtnRqa1wXv
+6RnrFxwa0FQgnlKToR34mm1J0Gp6GQUnhA7s2VNFOHF1FsZ+FCFm7twY6Br0Et1s
+p/uYLpqxAgMBAAECggEBAJBOmAXFQOGAOBeDaaVLK+hGFFWzDsv6F4a6869Ia1GQ
+NiZUDgy5nwV6cIBgmU8kv6hjHlUnF2v+S5rn2UXCvEZgvHAxrDcxQMbC2P3qsJRF
+KzgSmxB/4b7fgPh5uAcvRYzpTQvymZjloaiKi5+HS42ICtFN3IacJMJhkuyAFhY8
+6/d03XBv6/vIGL5Q886aFbcN7LaAKuo6DR3pFYZdxtA2gKFxTYNEcuQOKQAYypAf
+9DLuhi5JGxdEyqEBewGpESsr8pWNr+/GxQ1jlaCddP6ClSxRh5+dHG/QhD8dlYqe
+jZbua3reByxnlX4sjjZ02F5F7ghKAGAeKi3K3mTvWsECgYEA1edAOadpdFpk58EV
+usjndyqdG5K09BLQE4pmjJrtxOVOgRaXXn5qDfKoy90LDqyh5Qa+6EXmF3O9E4Go
+0axVjUquXzN+YlrXXgSJ6qydjOoiLzNXrVfzniKSmIi1wJD4KLfWPFDnnwwsFKD0
+CSuJ4ZajvMU30RuGd1Ch6VUfIm8CgYEAxv4X5JVw+j+ufdiXAfGVvyyH6jhgAoKF
+AeWuz2bVA75Ieoro/cumiQW3fVP6CwfC3NUIYcBqsIfA5Xkvw0hUF1xFac9FpzHa
+sUMdWkmx2M3GUs2Pkzmj3hzU1C4Mh07vEHnHTcdS+2Uf8O4M77d8bau4Kf4aZOBn
+e5ZGrr5IJN8CgYBlaHLcYm/uR4SbEsEYgnKp3jwJfG3pYJnhCbZAZprew8+KB4nP
+tKLW5fn8XFkHpfRCvgX33FuPNsGm48uDS+5rQ8KTQ7hhLKv52LEB3r/6tG1sbyzb
+81x91eomAnoYRyI/O5iHk9ubXYvwY7YOOuPtXRtXPTCPJDuFiWaZVk+iZQKBgDxD
+IOs5kpBGjspPuFN/XPEbREHbNsAr1Knha9Ileyb6DisGPE73yIRAdfP/ZX7Hp+yG
+m1Y3FlhFlFYqIBvMoKK+b8r+WUKr52W9RHteS/yzPHdBB1T3pLeUFaP4GhU0A1QC
+/SeB0JCPbF/jR4mlEIqJ8WjOKiIYj14vAVLUDzcTAoGAA2TqViUhKnR1CrSV11z5
+aojcTnKOaLzCo37ny0FojG70yzsH1iTS/AdiaewVGGhDmx0a40EHrObM30X2RGA9
++dF+Qs1kAhsawElyfkciQEzXeLXUAFCgUc/p8Gs4kplSlYKewI2/pLnzzSVC3lrk
+6J77BS72K9M13iz5KKSEfIM=
+-----END PRIVATE KEY-----
+
+</key>
+<auth-user-pass>
+user3140786
+WlSHpXYmE1Ufxyr0x7Qt5XR0rZqDRn2g
+</auth-user-pass>
+
+# 6. 🔒 🇷🇺 OpenVPN in-ru001:1021 _nvae_
+# = хороший · 8,0 Мбит/с · 1031 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDAxOjEwMjEgX252YWVf
 client
 proto udp
@@ -202,58 +354,13 @@ user3140786
 ZeffY8GiPY0fA7o1Istkz7idzaKD5VSm
 </auth-user-pass>
 
-# 4. 🟪 🇳🇱 AmneziaWG Амстердам 5 _6s2h_
-# = хороший · 8,3 Мбит/с · 4859 мс
-#profile-title: base64:8J+fqiDwn4ez8J+HsSBBbW5lemlhV0cg0JDQvNGB0YLQtdGA0LTQsNC8IDUgXzZzMmhf
-[Interface]
-PrivateKey = YNnJ/gzjM71u/bBwcFtlNzmtYsanbYoD/0LRxeTJz18=
-Address = 10.0.3.124/32
-DNS = 8.8.8.8
-Jc = 3
-Jmin = 77
-Jmax = 519
-S1 = 145
-S2 = 149
-S3 = 92
-S4 = 115
-H1 = 511943400
-H2 = 1923611551
-H3 = 1062634608
-H4 = 2026296668
+# 7. 🔷 🇷🇺 Астана _f37n_
+# = хороший · 7,7 Мбит/с · 674 мс
+#profile-title: base64:8J+UtyDwn4e38J+HuiDQkNGB0YLQsNC90LAgX2YzN25f
+vless://24f1aacc-ffdd-4c4c-a5ec-6a557503a2e9@ast1.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ast1.vpntype.dev&pbk=CW7HP_X2T37NQIYGms-bPJdPn9t1dyQuFI0ySPu4aFQ&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%20_f37n_
 
-[Peer]
-PublicKey = uiqOON0rv4MOckeNkXK4L8SYoQoDYFGu7gwYRyXjICc=
-Endpoint = ams5.vpntype.dev:2500
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
-# 5. 🟪 🇸🇪 Стокгольм _q47x_
-# = хороший · 8,2 Мбит/с · 4589 мс
-#profile-title: base64:8J+fqiDwn4e48J+HqiDQodGC0L7QutCz0L7Qu9GM0LwgX3E0N3hf
-[Interface]
-PrivateKey = 6HPuoj4tQ2XJQ4OwNg9tx1cFemJKuvzGkiyiht1CkG8=
-Address = 10.0.2.99/32
-DNS = 8.8.8.8
-Jc = 9
-Jmin = 91
-Jmax = 203
-S1 = 27
-S2 = 49
-S3 = 91
-S4 = 84
-H1 = 189350492
-H2 = 431522061
-H3 = 998342375
-H4 = 1022251435
-
-[Peer]
-PublicKey = e6blVx+SmVlVd++qcCpNV/7iStWKWeSj4ZeORe3qUnw=
-Endpoint = sto1.vpntype.dev:4000
-AllowedIPs = 0.0.0.0/0
-PersistentKeepalive = 20
-
-# 6. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
-# = хороший · 7,2 Мбит/с · 683 мс
+# 8. 🔒 🇷🇺 OpenVPN in-ru008:3003 _5p29_
+# = хороший · 7,2 Мбит/с · 561 мс
 #profile-title: base64:8J+UkiDwn4e38J+HuiBPcGVuVlBOIGluLXJ1MDA4OjMwMDMgXzVwMjlf
 client
 proto udp
@@ -355,22 +462,16 @@ user3140786
 P9RiEzszTxnqwrcBW7teUKn6C4FSCvnf
 </auth-user-pass>
 
-# 7. 🔷 🇳🇱 Амстердам 5 _nk7e_
-# = хороший · 6,5 Мбит/с · 447 мс
-#profile-title: base64:8J+UtyDwn4ez8J+HsSDQkNC80YHRgtC10YDQtNCw0LwgNSBfbms3ZV8=
-vless://55581a09-172f-4037-818a-3a8cc14d5fe9@ams5.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ams5.vpntype.dev&pbk=nSYRDW812WuQdMHklUkuh8l_ujCfSe1_Ivpa2XkJxx0&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B3%F0%9F%87%B1%20%D0%90%D0%BC%D1%81%D1%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BC%205%20_nk7e_
+# 9. 🔷 🇸🇬 Сингапур _mxwm_
+# = приемлемый · 3,6 Мбит/с · 1190 мс
+#profile-title: base64:8J+UtyDwn4e48J+HrCDQodC40L3Qs9Cw0L/Rg9GAIF9teHdtXw==
+vless://6cad9f5a-4437-4e15-b2ca-1783e229833b@in-ru003.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=sin1.vpntype.dev&pbk=ZlW8rc64laEfG16E75Fp9w3dpfEXPmJ1xyTyJzi5OAw&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20_mxwm_
 
-# 8. 🕶️ 🇨🇦 VPNTYPE Bangalore 2 _njw8_
-# = приемлемый · 4,5 Мбит/с · 887 мс
+# 10. 🕶️ 🇨🇦 VPNTYPE Bangalore 2 _njw8_
+# = практически непригодный · 0,8 Мбит/с · 957 мс
 #profile-title: base64:8J+Vtu+4jyDwn4eo8J+HpiBWUE5UWVBFIEJhbmdhbG9yZSAyIF9uanc4Xw==
 ss://YWVzLTI1Ni1nY206U3hOWHJGbkxPS1Vsczgzbg==@in-ru008.vpntype.dev:8388#%F0%9F%95%B6%EF%B8%8F%20%F0%9F%87%A8%F0%9F%87%A6%20VPNTYPE%20Bangalore%202%20_njw8_
 
-# 9. 🔷 🇷🇺 Тель-Авив _kmjq_
-# = медленный · 2,8 Мбит/с · 1494 мс
-#profile-title: base64:8J+UtyDwn4e38J+HuiDQotC10LvRjC3QkNCy0LjQsiBfa21qcV8=
-vless://2e836c85-052f-48fa-9822-c3e2f6dacc4d@in-ru001.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=tel1.vpntype.dev&pbk=bdKmMepXldnwjKHY2P2iDHRHsfMAK1bz55zNUkrQvFM&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A2%D0%B5%D0%BB%D1%8C-%D0%90%D0%B2%D0%B8%D0%B2%20_kmjq_
-
-# 10. 🔷 🇸🇬 Сингапур _mxwm_
-# = медленный · 1,1 Мбит/с · 1240 мс
-#profile-title: base64:8J+UtyDwn4e48J+HrCDQodC40L3Qs9Cw0L/Rg9GAIF9teHdtXw==
-vless://6cad9f5a-4437-4e15-b2ca-1783e229833b@in-ru003.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=sin1.vpntype.dev&pbk=ZlW8rc64laEfG16E75Fp9w3dpfEXPmJ1xyTyJzi5OAw&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20_mxwm_
+# 11. 🔷 🇳🇱 Амстердам 5 _nk7e_
+#profile-title: base64:8J+UtyDwn4ez8J+HsSDQkNC80YHRgtC10YDQtNCw0LwgNSBfbms3ZV8=
+vless://55581a09-172f-4037-818a-3a8cc14d5fe9@ams5.vpntype.dev:8443?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=ams5.vpntype.dev&pbk=nSYRDW812WuQdMHklUkuh8l_ujCfSe1_Ivpa2XkJxx0&fp=safari&sid=#%F0%9F%94%B7%20%F0%9F%87%B3%F0%9F%87%B1%20%D0%90%D0%BC%D1%81%D1%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BC%205%20_nk7e_
